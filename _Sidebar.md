@@ -1,0 +1,1 @@
+[Architecture repository](https://github.com/RadekBucki/OpinionCollectorArchitecture)
