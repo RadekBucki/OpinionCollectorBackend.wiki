@@ -2,4 +2,4 @@
 
 [**Architecture Repository**](https://github.com/RadekBucki/OpinionCollectorArchitecture)
 
-[**Frontend Repository**](https://github.com/RadekBucki/)
+[**Frontend Repository**](https://github.com/RadekBucki/OpinionCollectorFrontend)
