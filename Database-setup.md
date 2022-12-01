@@ -16,4 +16,7 @@
 4. Build JAR file using `mvn clean install`.
 5. When build is done remove previously added values from `application.yml` (recommended step to avoid pushing these credentials accidentally into remote repository).
 6. Find JAR file in `target` directory, copy its absolute path and enter it into correct place in script (prompt should be visible).
-7. Application is running now.  
+7. Application is running now.
+
+## Notes
+* Process has been performed on revision [cb3cc8bb](https://github.com/RadekBucki/OpinionCollectorBackend/commit/cb3cc8bb9ea6b8269cd54a3f3cf2b086e300c497)
