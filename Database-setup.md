@@ -44,3 +44,5 @@ Update port mapping in:
 and **src/main/resources/application.yml:7**
 * from:    `url: jdbc:postgresql://localhost:5432/opinioncollector`
 * to  :    `url: jdbc:postgresql://localhost:5002/opinioncollector`
+
+Remember to not push this changes to repository, bacause this is only your local fix. You can add this files to `.git/info/exclude` (private .gitignore to don'f forget about it)
