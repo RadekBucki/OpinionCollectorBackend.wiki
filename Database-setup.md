@@ -10,7 +10,6 @@
 1. Run `run.sh` script in `./run` directory.
 2. Follow the instructions:
 
-* If it is your first installation enter _n_. Otherwise enter _y_ and jump to step _3_.
 * Enter name for docker image (if you want to choose default name press ENTER - recommended).
 * Enter name for docker container (if you want to choose default name press ENTER - recommended).
 * Enter username and password for new database (it will be used to login).
@@ -18,12 +17,9 @@
 
 3. Go to `application.yml` and add username and password (the same as you entered to create database) into
    fields `spring.datasource.username` and `spring.datasource.password`.
-4. Build JAR file using `mvn clean install`.
-5. When build is done remove previously added values from `application.yml` (recommended step to avoid pushing these
-   credentials accidentally into remote repository).
-6. Find JAR file in `target` directory, copy its absolute path and enter it into correct place in script (prompt should
-   be visible).
-7. When application starts you can execute `resources/init.sql` script which inserts some sample data into each table.
+4. Build app using `mvn clean install`.
+5. Run app using your default IDE run configuration.
+6. When application starts you can execute `resources/init.sql` script which inserts some sample data into each table.
 
 ## Notes
 
