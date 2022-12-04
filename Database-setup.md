@@ -30,3 +30,7 @@
 * Hibernate Database Schema:
 
   <img height="600" src="images/hibernateSchema.png" width="600" alt="schema"/>
+
+## Troubleshooting
+* Ad steps 1 - remember to use unix system or WSL on Windows
+* If you have this: `./run.sh: line 2: $'\r': command not found` try to remove second line in run.sh
