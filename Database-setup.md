@@ -29,4 +29,18 @@
 
 ## Troubleshooting
 * Ad steps 1 - remember to use unix system or WSL on Windows
-* If you have this: `./run.sh: line 2: $'\r': command not found` try to remove second line in run.sh
+* If you have this: `./run.sh: line 2: $'\r': command not found` 
+
+try to remove second line in run.sh
+
+* If you have problem with connection to database probably you have somethin else on port 5432
+
+Update port mapping in:
+
+**run/setup_database.sh:29**
+* from:    `-p 5432:5432 "$docker_image_name"`
+* to  :    `-p 5002:5432 "$docker_image_name"`
+
+and **src/main/resources/application.yml:7**
+* from:    `url: jdbc:postgresql://localhost:5432/opinioncollector`
+* to  :    `url: jdbc:postgresql://localhost:5002/opinioncollector`
