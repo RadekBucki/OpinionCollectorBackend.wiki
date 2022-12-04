@@ -27,8 +27,6 @@
 
 ## Notes
 
-* Process has been performed on
-  revision [cb3cc8bb](https://github.com/RadekBucki/OpinionCollectorBackend/commit/cb3cc8bb9ea6b8269cd54a3f3cf2b086e300c497)
 * Hibernate Database Schema:
 
   <img height="600" src="images/hibernateSchema.png" width="600" alt="schema"/>
