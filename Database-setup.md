@@ -46,3 +46,11 @@ and **src/main/resources/application.yml:7**
 * to  :    `url: jdbc:postgresql://localhost:5002/opinioncollector`
 
 Remember to not push this changes to repository, bacause this is only your local fix. You can add this files to `.git/info/exclude` (private .gitignore to don'f forget about it)
+
+.sh file not found:
+use commend soudo bash fileName.sh
+
+Docker command not found:
+on your WSL you have to set default one on the distro you want to use for docker desktop
+for me it was Ubuntu: wsl --set-default Ubuntu
+for more info refer to: (https://docs.docker.com/desktop/windows/wsl/#enabling-docker-support-in-wsl-2-distros)
