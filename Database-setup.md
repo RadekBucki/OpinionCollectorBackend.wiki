@@ -23,7 +23,7 @@
    credentials accidentally into remote repository).
 6. Find JAR file in `target` directory, copy its absolute path and enter it into correct place in script (prompt should
    be visible).
-7. Application is running now.
+7. When application starts you can execute `resources/init.sql` script which inserts some sample data into each table.
 
 ## Notes
 
