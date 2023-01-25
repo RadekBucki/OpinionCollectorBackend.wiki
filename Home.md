@@ -1,4 +1,9 @@
 Welcome to the OpinionCollectorBackend wiki!
 
-While starting coding in this repository you approve [Coding Standards](https://github.com/RadekBucki/OpinionCollectorBackend/wiki/Coding-standards) 
-and [Git Standards](https://github.com/RadekBucki/OpinionCollectorBackend/wiki/Git-standards)
+This repository is Part of Opinion Collector project:
+
+| Responsibility | Link                                                       |
+| -------------- | ---------------------------------------------------------- |
+| Architecture   | https://github.com/RadekBucki/OpinionCollectorArchitecture |
+| Backend        | https://github.com/RadekBucki/OpinionCollectorBackend      |
+| Frontend       | https://github.com/RadekBucki/OpinionCollectorFrontend     |
